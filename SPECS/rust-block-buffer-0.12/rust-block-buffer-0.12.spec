@@ -4,11 +4,11 @@
 # SPDX-License-Identifier: MulanPSL-2.0
 
 %global crate_name block-buffer
-%global full_version 0.12.0
+%global full_version 0.12.1
 %global pkgname block-buffer-0.12
 
 Name:           rust-block-buffer-0.12
-Version:        0.12.0
+Version:        0.12.1
 Release:        %autorelease
 Summary:        Rust crate "block-buffer"
 License:        MIT OR Apache-2.0
