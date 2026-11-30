@@ -13,7 +13,7 @@ Release:        %autorelease
 Summary:        Rust crate "block-buffer"
 License:        MIT OR Apache-2.0
 URL:            https://github.com/RustCrypto/utils
-#!RemoteAsset:  sha256:cdd35008169921d80bc60d3d0ab416eecb028c4cd653352907921d95084790be
+#!RemoteAsset:  sha256:d2f6c7dbe95a6ed67ad9f18e57daf93a2f034c524b99fd2b76d18fdfeb6660aa
 Source:         https://static.crates.io/crates/%{crate_name}/%{full_version}/download#/%{name}-%{version}.tar.gz
 BuildArch:      noarch
 BuildSystem:    rustcrates
