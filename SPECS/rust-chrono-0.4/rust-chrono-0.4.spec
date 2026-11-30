@@ -13,7 +13,7 @@ Release:        %autorelease
 Summary:        Rust crate "chrono"
 License:        MIT OR Apache-2.0
 URL:            https://github.com/chronotope/chrono
-#!RemoteAsset:  sha256:c673075a2e0e5f4a1dde27ce9dee1ea4558c7ffe648f576438a20ca1d2acc4b0
+#!RemoteAsset:  sha256:1aa79e62e7697b8e29b513a68abacf485adcd1fe8284a4316c5ae868e6633327
 Source:         https://static.crates.io/crates/%{crate_name}/%{full_version}/download#/%{name}-%{version}.tar.gz
 BuildArch:      noarch
 BuildSystem:    rustcrates
