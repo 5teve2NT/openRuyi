@@ -12,7 +12,7 @@ Release:        %autorelease
 Summary:        Comprehensive WSGI web application library
 License:        BSD-3-Clause
 URL:            https://github.com/pallets/werkzeug
-#!RemoteAsset:  sha256:9bad61a4268dac112f1c5cd4630a56ede601b6ed420300677a869083d70a4c44
+#!RemoteAsset:  sha256:55ca7c70a75689be937aa27f8ff4b018f06ff4838fc73045560bf0f5a1291060
 Source0:        https://files.pythonhosted.org/packages/source/w/%{srcname}/%{srcname}-%{version}.tar.gz
 BuildArch:      noarch
 BuildSystem:    pyproject
