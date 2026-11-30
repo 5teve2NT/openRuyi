@@ -7,7 +7,7 @@
 
 Summary:        Lexer generator for C/C++
 Name:           re2c
-Version:        4.3
+Version:        4.6
 Release:        %autorelease
 License:        LicenseRef-openRuyi-Public-Domain
 URL:            https://re2c.org/
