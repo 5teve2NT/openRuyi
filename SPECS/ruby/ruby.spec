@@ -22,7 +22,7 @@ Summary:        Ruby programming language interpreter
 License:        (Ruby OR BSD-2-Clause) AND MIT
 URL:            https://www.ruby-lang.org/
 VCS:            git:https://github.com/ruby/ruby.git
-#!RemoteAsset:  sha256:f35f6edfa3dabb3f723f9d0cf1906c6512ae77f4e412ab1e68cc6e91d230fa80
+#!RemoteAsset:  sha256:b53eef3371fa5d3e3b74340edcd015f06d5d8853968d4e539a5264fce41ed9f1
 Source0:        https://cache.ruby-lang.org/pub/ruby/4.0/ruby-%{version}.tar.gz
 BuildSystem:    autotools
 
