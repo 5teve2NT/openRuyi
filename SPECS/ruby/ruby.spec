@@ -16,7 +16,7 @@
 %global ruby_gemextdir %{ruby_gemdir}/extensions/%{ruby_arch}/%{ruby_api_version}
 
 Name:           ruby
-Version:        4.0.4
+Version:        4.0.10
 Release:        %autorelease
 Summary:        Ruby programming language interpreter
 License:        (Ruby OR BSD-2-Clause) AND MIT
