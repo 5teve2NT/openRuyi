@@ -7,7 +7,7 @@
 %global srcname werkzeug
 
 Name:           python-%{srcname}
-Version:        3.1.8
+Version:        3.1.9
 Release:        %autorelease
 Summary:        Comprehensive WSGI web application library
 License:        BSD-3-Clause
