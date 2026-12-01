@@ -13,7 +13,7 @@ Release:        %autorelease
 Summary:        Rust crate "ctutils"
 License:        Apache-2.0 OR MIT
 URL:            https://github.com/RustCrypto/utils/tree/master/ctselect
-#!RemoteAsset:  sha256:7d5515a3834141de9eafb9717ad39eea8247b5674e6066c404e8c4b365d2a29e
+#!RemoteAsset:  sha256:261af4dc7a06ea8a527a8717d8cbba3417530d6ea14e1edb3de6b67806be474f
 Source:         https://static.crates.io/crates/%{crate_name}/%{full_version}/download#/%{name}-%{version}.tar.gz
 BuildArch:      noarch
 BuildSystem:    rustcrates
