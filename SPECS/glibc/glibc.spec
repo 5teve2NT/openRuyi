@@ -588,3 +588,4 @@ rpm.spawn({"%{_sbindir}/ldconfig"})
 
 %changelog
 %autochangelog
+# final audit rebuild gate probe 2026-12-01
