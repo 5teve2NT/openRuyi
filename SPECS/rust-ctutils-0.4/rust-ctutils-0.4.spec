@@ -4,11 +4,11 @@
 # SPDX-License-Identifier: MulanPSL-2.0
 
 %global crate_name ctutils
-%global full_version 0.4.2
+%global full_version 0.4.8
 %global pkgname ctutils-0.4
 
 Name:           rust-ctutils-0.4
-Version:        0.4.2
+Version:        0.4.8
 Release:        %autorelease
 Summary:        Rust crate "ctutils"
 License:        Apache-2.0 OR MIT
