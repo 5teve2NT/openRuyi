@@ -4,11 +4,11 @@
 # SPDX-License-Identifier: MulanPSL-2.0
 
 %global crate_name event-listener
-%global full_version 5.4.1
+%global full_version 5.4.2
 %global pkgname event-listener-5
 
 Name:           rust-event-listener-5
-Version:        5.4.1
+Version:        5.4.2
 Release:        %autorelease
 Summary:        Rust crate "event-listener"
 License:        Apache-2.0 OR MIT
