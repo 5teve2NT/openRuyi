@@ -13,7 +13,7 @@ Release:        %autorelease
 Summary:        Rust crate "libz-sys"
 License:        MIT OR Apache-2.0
 URL:            https://github.com/rust-lang/libz-sys
-#!RemoteAsset:  sha256:fc3a226e576f50782b3305c5ccf458698f92798987f551c6a02efe8276721e22
+#!RemoteAsset:  sha256:fee3f59f4321dab0c78d828942e7aa09d0bd8ad6e78a501977e6bf3d02938045
 Source:         https://static.crates.io/crates/%{crate_name}/%{full_version}/download#/%{name}-%{version}.tar.gz
 BuildArch:      noarch
 BuildSystem:    rustcrates
