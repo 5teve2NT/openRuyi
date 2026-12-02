@@ -4,11 +4,11 @@
 # SPDX-License-Identifier: MulanPSL-2.0
 
 %global crate_name lru
-%global full_version 0.18.0
+%global full_version 0.18.5
 %global pkgname lru-0.18
 
 Name:           rust-lru-0.18
-Version:        0.18.0
+Version:        0.18.5
 Release:        %autorelease
 Summary:        Rust crate "lru"
 License:        MIT
