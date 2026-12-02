@@ -4,11 +4,11 @@
 # SPDX-License-Identifier: MulanPSL-2.0
 
 %global crate_name libz-sys
-%global full_version 1.1.28
+%global full_version 1.1.33
 %global pkgname libz-sys-1
 
 Name:           rust-libz-sys-1
-Version:        1.1.28
+Version:        1.1.33
 Release:        %autorelease
 Summary:        Rust crate "libz-sys"
 License:        MIT OR Apache-2.0
