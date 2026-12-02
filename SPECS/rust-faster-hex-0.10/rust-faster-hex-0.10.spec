@@ -13,7 +13,7 @@ Release:        %autorelease
 Summary:        Rust crate "faster-hex"
 License:        MIT
 URL:            https://github.com/NervosFoundation/faster-hex
-#!RemoteAsset:  sha256:7223ae2d2f179b803433d9c830478527e92b8117eab39460edae7f1614d9fb73
+#!RemoteAsset:  sha256:04839bdf9d8c10f66806fad16b852fc72aab80873aebc3cb69d85b4fa41543ed
 Source:         https://static.crates.io/crates/%{crate_name}/%{full_version}/download#/%{name}-%{version}.tar.gz
 BuildArch:      noarch
 BuildSystem:    rustcrates
