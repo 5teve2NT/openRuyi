@@ -4,11 +4,11 @@
 # SPDX-License-Identifier: MulanPSL-2.0
 
 %global crate_name faster-hex
-%global full_version 0.10.0
+%global full_version 0.10.1
 %global pkgname faster-hex-0.10
 
 Name:           rust-faster-hex-0.10
-Version:        0.10.0
+Version:        0.10.1
 Release:        %autorelease
 Summary:        Rust crate "faster-hex"
 License:        MIT
