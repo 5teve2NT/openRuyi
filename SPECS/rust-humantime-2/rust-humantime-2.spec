@@ -4,11 +4,11 @@
 # SPDX-License-Identifier: MulanPSL-2.0
 
 %global crate_name humantime
-%global full_version 2.3.0
+%global full_version 2.4.0
 %global pkgname humantime-2
 
 Name:           rust-humantime-2
-Version:        2.3.0
+Version:        2.4.0
 Release:        %autorelease
 Summary:        Rust crate "humantime"
 License:        MIT OR Apache-2.0
