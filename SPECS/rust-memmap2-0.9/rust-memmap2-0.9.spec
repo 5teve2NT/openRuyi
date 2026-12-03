@@ -4,11 +4,11 @@
 # SPDX-License-Identifier: MulanPSL-2.0
 
 %global crate_name memmap2
-%global full_version 0.9.10
+%global full_version 0.9.12
 %global pkgname memmap2-0.9
 
 Name:           rust-memmap2-0.9
-Version:        0.9.10
+Version:        0.9.12
 Release:        %autorelease
 Summary:        Rust crate "memmap2"
 License:        MIT OR Apache-2.0
