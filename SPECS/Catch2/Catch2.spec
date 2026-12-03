@@ -7,7 +7,7 @@
 # SPDX-License-Identifier: MulanPSL-2.0
 
 Name:           Catch2
-Version:        3.14.0
+Version:        3.14.1
 Release:        %autorelease
 Summary:        A modern, C++-native test framework for TDD and BDD
 License:        BSL-1.0
