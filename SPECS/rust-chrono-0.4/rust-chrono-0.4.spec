@@ -4,11 +4,11 @@
 # SPDX-License-Identifier: MulanPSL-2.0
 
 %global crate_name chrono
-%global full_version 0.4.44
+%global full_version 0.4.45
 %global pkgname chrono-0.4
 
 Name:           rust-chrono-0.4
-Version:        0.4.44
+Version:        0.4.45
 Release:        %autorelease
 Summary:        Rust crate "chrono"
 License:        MIT OR Apache-2.0
