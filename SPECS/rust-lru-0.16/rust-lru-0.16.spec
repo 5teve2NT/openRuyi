@@ -13,7 +13,7 @@ Release:        %autorelease
 Summary:        Rust crate "lru"
 License:        MIT
 URL:            https://github.com/jeromefroe/lru-rs
-#!RemoteAsset:  sha256:a1dc47f592c06f33f8e3aea9591776ec7c9f9e4124778ff8a3c3b87159f7e593
+#!RemoteAsset:  sha256:7f66e8d5d03f609abc3a39e6f08e4164ebf1447a732906d39eb9b99b7919ef39
 Source:         https://static.crates.io/crates/%{crate_name}/%{full_version}/download#/%{name}-%{version}.tar.gz
 BuildArch:      noarch
 BuildSystem:    rustcrates
