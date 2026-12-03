@@ -4,11 +4,11 @@
 # SPDX-License-Identifier: MulanPSL-2.0
 
 %global crate_name orion
-%global full_version 0.17.13
+%global full_version 0.17.16
 %global pkgname orion-0.17
 
 Name:           rust-orion-0.17
-Version:        0.17.13
+Version:        0.17.16
 Release:        %autorelease
 Summary:        Rust crate "orion"
 License:        MIT
