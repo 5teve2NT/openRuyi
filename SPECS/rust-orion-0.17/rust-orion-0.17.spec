@@ -13,7 +13,7 @@ Release:        %autorelease
 Summary:        Rust crate "orion"
 License:        MIT
 URL:            https://github.com/orion-rs/orion
-#!RemoteAsset:  sha256:58fa7b8bd24f9f1b7fa56de934075adba4b6fb1bf0bf38db74f4236e05e14776
+#!RemoteAsset:  sha256:be0ab36a035b13899701dd991f918616c31694c9219908807ee56d6562c60568
 Source:         https://static.crates.io/crates/%{crate_name}/%{full_version}/download#/%{name}-%{version}.tar.gz
 BuildArch:      noarch
 BuildSystem:    rustcrates
