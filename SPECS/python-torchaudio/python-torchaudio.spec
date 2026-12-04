@@ -7,13 +7,13 @@
 %global srcname torchaudio
 
 Name:           python-%{srcname}
-Version:        2.11.0
+Version:        2.11.1
 Release:        %autorelease
 Summary:        Audio library for PyTorch
 License:        BSD-2-Clause
 URL:            https://github.com/pytorch/audio
 # PyPI only provides prebuilt wheels for this release; build from GitHub source.
-#!RemoteAsset:  sha256:599ec24e7e1eef476ef21f0178e33da00e2434f930ba42e9cc20bf4002220486
+#!RemoteAsset:  sha256:594db84c91cb795a13853d1ee457d0f874dd95838b6f029eaaf518fb3838cdf5
 Source0:        %{url}/archive/refs/tags/v%{version}.tar.gz
 BuildSystem:    pyproject
 
