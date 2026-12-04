@@ -10,7 +10,7 @@
 %define git_sha         68c065e562994b89e333e77b039ad066f933c586
 
 Name:           etcd
-Version:        3.7.2
+Version:        3.7.4
 Release:        %autorelease
 Summary:        Distributed reliable key-value store
 License:        Apache-2.0
