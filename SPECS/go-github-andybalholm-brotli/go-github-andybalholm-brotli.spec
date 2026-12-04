@@ -13,7 +13,7 @@ Release:        %autorelease
 Summary:        Pure Go Brotli encoder and decoder
 License:        MIT
 URL:            https://github.com/andybalholm/brotli
-#!RemoteAsset:  sha256:9da6cad02f9853f5d93b655e1948dd6508bb9093712c240ba52563c9920731ff
+#!RemoteAsset:  sha256:2f40703854f22c0ccac72ed4465cc0e23d23690ca1c1b9fd97059016db22f269
 Source0:        https://github.com/andybalholm/brotli/archive/v%{version}.tar.gz#/%{_name}-%{version}.tar.gz
 BuildArch:      noarch
 BuildSystem:    golangmodules
