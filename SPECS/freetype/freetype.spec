@@ -9,15 +9,15 @@
 %bcond bootstrap 1
 
 Name:           freetype
-Version:        2.14.3
+Version:        2.15.0
 Release:        %autorelease
 Summary:        A free and portable font rendering engine
 License:        (FTL OR GPL-2.0-or-later) AND BSD-3-Clause AND MIT AND MIT-Modern-Variant AND LicenseRef-openRuyi-Public-Domain AND Zlib
 URL:            https://www.freetype.org
 VCS:            git:https://gitlab.freedesktop.org/freetype/freetype.git
-#!RemoteAsset:  sha256:36bc4f1cc413335368ee656c42afca65c5a3987e8768cc28cf11ba775e785a5f
+#!RemoteAsset:  sha256:93cd47eb719c325107f2d3cf087d06299e944c3b48a40b55537302304dea1dd5
 Source0:        http://download.savannah.gnu.org/releases/freetype/freetype-%{version}.tar.xz
-#!RemoteAsset:  sha256:66a988d8bbb58f83efafe555678ac172f70f0b060cf61424fe5460157470fd21
+#!RemoteAsset:  sha256:151b3f0a221b39775a0b2aa8e5893a60c4ef5ed7081371c5cce27250808bdff5
 Source1:        http://download.savannah.gnu.org/releases/freetype/freetype-doc-%{version}.tar.xz
 Source2:        ftconfig.h
 BuildSystem:    autotools
