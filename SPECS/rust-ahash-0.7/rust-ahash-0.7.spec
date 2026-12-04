@@ -4,11 +4,11 @@
 # SPDX-License-Identifier: MulanPSL-2.0
 
 %global crate_name ahash
-%global full_version 0.7.8
+%global full_version 0.7.9
 %global pkgname ahash-0.7
 
 Name:           rust-ahash-0.7
-Version:        0.7.8
+Version:        0.7.9
 Release:        %autorelease
 Summary:        Rust crate "ahash"
 License:        MIT OR Apache-2.0
