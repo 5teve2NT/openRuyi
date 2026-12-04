@@ -13,7 +13,7 @@ Release:        %autorelease
 Summary:        Rust crate "allocator-api2"
 License:        MIT OR Apache-2.0
 URL:            https://github.com/zakarumych/allocator-api2
-#!RemoteAsset:  sha256:683d7910e743518b0e34f1186f92494becacb047c7b6bf616c96772180fef923
+#!RemoteAsset:  sha256:57b212daf2e827b1ccdd778b7eb48ba433e58cb0e4f27b43cd6b7a608425a014
 Source:         https://static.crates.io/crates/%{crate_name}/%{full_version}/download#/%{name}-%{version}.tar.gz
 BuildArch:      noarch
 BuildSystem:    rustcrates
