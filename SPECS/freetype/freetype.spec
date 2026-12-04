@@ -9,7 +9,7 @@
 %bcond bootstrap 1
 
 Name:           freetype
-Version:        2.14.3
+Version:        2.15.0
 Release:        %autorelease
 Summary:        A free and portable font rendering engine
 License:        (FTL OR GPL-2.0-or-later) AND BSD-3-Clause AND MIT AND MIT-Modern-Variant AND LicenseRef-openRuyi-Public-Domain AND Zlib
