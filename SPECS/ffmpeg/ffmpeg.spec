@@ -25,7 +25,7 @@
 %global _test_target fate
 
 Name:           ffmpeg
-Version:        9.0.2
+Version:        9.1
 Release:        %autorelease
 Summary:        A complete solution to record, convert and stream audio and video
 License:        GPL-3.0-or-later
