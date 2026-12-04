@@ -5,7 +5,7 @@
 # SPDX-License-Identifier: MulanPSL-2.0
 
 Name:           ceph-csi
-Version:        3.17.0
+Version:        3.18.2
 Release:        %autorelease
 Summary:        Container Storage Interface driver for Ceph
 License:        Apache-2.0
