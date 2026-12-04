@@ -13,7 +13,7 @@ Release:        %autorelease
 Summary:        Rust crate "ahash"
 License:        MIT OR Apache-2.0
 URL:            https://github.com/tkaitchuck/ahash
-#!RemoteAsset:  sha256:891477e0c6a8957309ee5c45a6368af3ae14bb510732d2684ffa19af310920f9
+#!RemoteAsset:  sha256:ae442e79f0396cdfccee3e4380cc8d4a9fabbd23dc4a25e1bcc7f960693104ed
 Source:         https://static.crates.io/crates/%{crate_name}/%{full_version}/download#/%{name}-%{version}.tar.gz
 BuildArch:      noarch
 BuildSystem:    rustcrates
