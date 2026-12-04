@@ -4,16 +4,16 @@
 # SPDX-License-Identifier: MulanPSL-2.0
 
 %global crate_name os_str_bytes
-%global full_version 7.2.0
+%global full_version 7.2.1
 %global pkgname os-str-bytes-7
 
 Name:           rust-os-str-bytes-7
-Version:        7.2.0
+Version:        7.2.1
 Release:        %autorelease
 Summary:        Rust crate "os_str_bytes"
 License:        MIT OR Apache-2.0
 URL:            https://github.com/dylni/os_str_bytes
-#!RemoteAsset:  sha256:89284d0c2af7b0eb5e814798aa07265413c8fd72009f7fc82ea25a81fb287ce9
+#!RemoteAsset:  sha256:73b489f051c9d2f4299ddf8d55e33c65c86a7b76f49359af15f79ebe541d1595
 Source:         https://static.crates.io/crates/%{crate_name}/%{full_version}/download#/%{name}-%{version}.tar.gz
 BuildArch:      noarch
 BuildSystem:    rustcrates
