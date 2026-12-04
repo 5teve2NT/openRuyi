@@ -8,7 +8,7 @@
 %global srcname dnspython
 
 Name:           python-%{srcname}
-Version:        2.9.1
+Version:        2.9.2
 Release:        %autorelease
 Summary:        DNS toolkit for Python
 License:        ISC
