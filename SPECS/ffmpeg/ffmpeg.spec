@@ -25,13 +25,13 @@
 %global _test_target fate
 
 Name:           ffmpeg
-Version:        9.0.2
+Version:        9.1
 Release:        %autorelease
 Summary:        A complete solution to record, convert and stream audio and video
 License:        GPL-3.0-or-later
 URL:            https://ffmpeg.org/
 VCS:            git:https://git.ffmpeg.org/ffmpeg.git
-#!RemoteAsset:  sha256:8c3850283eb25fa026482078a04051e0be17347b09ef81a0849bec15a96e002e
+#!RemoteAsset:  sha256:1a4d394ae63d190a526cd052eb4415c156b5c5e2df37efab41a7de0b8fde2433
 Source0:        https://ffmpeg.org/releases/ffmpeg-%{version}.tar.xz
 Source1:        enable_decoders
 Source2:        enable_encoders
