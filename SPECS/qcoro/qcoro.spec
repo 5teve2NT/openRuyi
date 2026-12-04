@@ -10,7 +10,7 @@ Release:        %autorelease
 Summary:        C++ Coroutines for Qt 6
 License:        MIT
 URL:            https://github.com/danvratil/qcoro
-#!RemoteAsset:  sha256:809afafab61593f994c005ca6e242300e1e3e7f4db8b5d41f8c642aab9450fbc
+#!RemoteAsset:  sha256:4bff7513c5c8e301b66308df05795043b1792ed16381a484e5c990171b8ff19e
 Source0:        https://github.com/qcoro/qcoro/archive/refs/tags/v%{version}.tar.gz
 BuildSystem:    cmake
 
