@@ -4,11 +4,11 @@
 # SPDX-License-Identifier: MulanPSL-2.0
 
 %global crate_name allocator-api2
-%global full_version 0.2.21
+%global full_version 0.2.22
 %global pkgname allocator-api2-0.2
 
 Name:           rust-allocator-api2-0.2
-Version:        0.2.21
+Version:        0.2.22
 Release:        %autorelease
 Summary:        Rust crate "allocator-api2"
 License:        MIT OR Apache-2.0
