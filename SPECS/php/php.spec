@@ -14,7 +14,7 @@
 %global _test_target test
 
 Name:           php
-Version:        8.5.12
+Version:        8.6.0
 Release:        %autorelease
 Summary:        The PHP Interpreter
 License:        PHP-3.01
