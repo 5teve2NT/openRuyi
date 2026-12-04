@@ -4,11 +4,11 @@
 # SPDX-License-Identifier: MulanPSL-2.0
 
 %global crate_name os_str_bytes
-%global full_version 7.2.0
+%global full_version 7.2.1
 %global pkgname os-str-bytes-7
 
 Name:           rust-os-str-bytes-7
-Version:        7.2.0
+Version:        7.2.1
 Release:        %autorelease
 Summary:        Rust crate "os_str_bytes"
 License:        MIT OR Apache-2.0
