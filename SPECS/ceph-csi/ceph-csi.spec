@@ -10,7 +10,7 @@ Release:        %autorelease
 Summary:        Container Storage Interface driver for Ceph
 License:        Apache-2.0
 URL:            https://github.com/ceph/ceph-csi
-#!RemoteAsset:  sha256:bc5655bc0511bba6e990daa58a59aba3fd656989f9968e35d2199f4a7b4ac50b
+#!RemoteAsset:  sha256:66956ce93b8bb545f9a4f236febaf6127a69236362cb5081bedeb14478460e5f
 Source0:        %{url}/archive/refs/tags/v%{version}.tar.gz#/%{name}-%{version}.tar.gz
 
 BuildRequires:  ceph-devel
