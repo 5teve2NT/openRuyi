@@ -14,7 +14,7 @@ Summary:        DNS toolkit for Python
 License:        ISC
 URL:            https://www.dnspython.org/
 VCS:            git:https://github.com/rthalley/dnspython
-#!RemoteAsset:  sha256:9a6d30e55f8dc63e6052597666112bff0586b95a2474a9deda03afbbf820d37a
+#!RemoteAsset:  sha256:8d4d39a513e649d634004ce4d39ade2352efcea472a0247535a5c2d18a9d7ba9
 Source0:        https://files.pythonhosted.org/packages/source/d/%{srcname}/%{srcname}-%{version}.tar.gz
 BuildArch:      noarch
 BuildSystem:    pyproject
