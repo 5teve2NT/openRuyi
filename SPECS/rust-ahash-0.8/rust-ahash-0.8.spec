@@ -4,16 +4,16 @@
 # SPDX-License-Identifier: MulanPSL-2.0
 
 %global crate_name ahash
-%global full_version 0.8.12
+%global full_version 0.8.15
 %global pkgname ahash-0.8
 
 Name:           rust-ahash-0.8
-Version:        0.8.12
+Version:        0.8.15
 Release:        %autorelease
 Summary:        Rust crate "ahash"
 License:        MIT OR Apache-2.0
 URL:            https://github.com/tkaitchuck/ahash
-#!RemoteAsset:  sha256:5a15f179cd60c4584b8a8c596927aadc462e27f2ca70c04e0071964a73ba7a75
+#!RemoteAsset:  sha256:3019c0b8d883a8a17df3129e417ef463c087807d245e8881a31d583dee1c0519
 Source:         https://static.crates.io/crates/%{crate_name}/%{full_version}/download#/%{name}-%{version}.tar.gz
 BuildArch:      noarch
 BuildSystem:    rustcrates
