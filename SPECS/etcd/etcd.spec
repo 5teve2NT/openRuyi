@@ -10,12 +10,12 @@
 %define git_sha         68c065e562994b89e333e77b039ad066f933c586
 
 Name:           etcd
-Version:        3.7.2
+Version:        3.7.4
 Release:        %autorelease
 Summary:        Distributed reliable key-value store
 License:        Apache-2.0
 URL:            https://github.com/etcd-io/etcd
-#!RemoteAsset:  sha256:5f5bfff6886c47ac841f46097b30f9aae917e918adf158d0b81042d078af93d0
+#!RemoteAsset:  sha256:b0282ec3148c7cb379ac345efd92d7bc06888f656e6f0902c75918a65d796a76
 Source0:        %{url}/archive/refs/tags/v%{version}.tar.gz#/%{name}-%{version}.tar.gz
 Source1:        etcd.service
 Source2:        etcd.sysusers
