@@ -5,7 +5,7 @@
 # SPDX-License-Identifier: MulanPSL-2.0
 
 Name:           qcoro
-Version:        0.12.0
+Version:        0.13.0
 Release:        %autorelease
 Summary:        C++ Coroutines for Qt 6
 License:        MIT
